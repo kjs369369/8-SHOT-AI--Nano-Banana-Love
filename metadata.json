@@ -1,0 +1,5 @@
+{
+  "name": "8-SHOT-AI--Nano-Banana-Love",
+  "description": "An application that generates multiple stylized images from a single user upload using the Gemini AI. Users can select the number of images, and the app automatically applies different camera angles, poses, and expressions.",
+  "requestFramePermissions": []
+}
